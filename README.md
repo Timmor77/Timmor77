@@ -14,7 +14,7 @@ AI undergraduate at **MBZUAI** (Abu Dhabi).
 - **[Signs](https://github.com/Timmor77/Signs)**: sign-language alphabet recognition in the browser
 - **[FractalFlow](https://github.com/Timmor77/FractalFlow)**: deep-zoom fractal rendering on the GPU
 - **[EV-Pulse](https://github.com/Timmor77/EV-Pulse)**: EV charging-load forecasting
-- **[Oulipo-bot](https://github.com/Timmor77/halo/tree/oulipo/oulipo)**: post-training Ministral 3 3B for constrained French and English writing (strict pass rate: 4.83% → 23.42% in project evaluations) · [Official Halo submission](https://whitecircle.com/halo/competition/submissions?q=Timmor77&submission=Timmor77/halo@oulipo)
+- **[Oulipo-bot](https://github.com/Timmor77/halo/tree/oulipo)**: post-training Ministral 3 3B for constrained French and English writing
 
 # 💻 Tech Stack
 
